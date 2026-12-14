@@ -3,8 +3,8 @@ name: pipeline
 on:
   push:
     branches: [main]
-    paths: ["app/**"] # Déclenché seulement quand le code de l'application change
-        - ".github/workflows/**"
+    paths: ["app/**", ".github/workflows/**"]
+    
 permissions:
   contents: write # Permet de pousser le commit contenant le nouveau tag
   packages: write # Permet de pousser l'image Docker dans ghcr.io
